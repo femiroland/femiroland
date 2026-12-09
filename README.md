@@ -1,16 +1,44 @@
-## Hi there 👋
+Hi, I’m Femi Roland 👋🏽
 
-<!--
-**femiroland/femiroland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Frontend Developer
 
-Here are some ideas to get you started:
+I’m an aspiring frontend developer focused on building responsive, functional and user-friendly web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into clean interfaces and continuously improving my skills through practical projects.
+
+Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript
+* Tailwind CSS
+* TypeScript
+* Git & GitHub
+* Vercel
+
+Featured Projects
+
+TellySMS — SMS Platform Interface
+
+A responsive SMS platform frontend with interactive dashboard elements and browser-based data persistence.
+
+Live Demo -   https://tellysms-frontend.vercel.app
+
+STASH — Personal Finance Dashboard
+
+A minimalist personal finance dashboard featuring interactive interface components and transaction workflows.
+
+Live Demo -    https://stash-v1-sable.vercel.app
+
+Currently
+
+* Improving my frontend development skills.
+* Building practical web applications.
+* Exploring API integration and modern frontend workflows.
+* Open to junior frontend opportunities and internships.
+
+Connect With Me
+
+* LinkedIn - https://www.linkedin.com/in/femiroland/
+* GitHub -  https://github.com/femiroland
+* X -  https://x.com/thefemiroland
