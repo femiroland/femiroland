@@ -1,44 +1,42 @@
-Hi, I’m **Femi Roland** 👋🏽
+![Femi Roland — developer profile](./assets/profile-card.svg)
 
-Junior Frontend Developer
+# Femi Roland
 
-I’m an aspiring frontend developer focused on building responsive, functional and user-friendly web experiences.
+Software developer building web products, with a focus on fintech and payments.
 
-I enjoy turning ideas into clean interfaces and continuously improving my skills through practical projects.
+## 🛠️ Tech stack
 
-**Tech Stack**
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
 
-* HTML5
-* CSS3
-* JavaScript
-* Tailwind CSS
-* TypeScript
-* Git & GitHub
-* Vercel
+## 🚧 Currently building
 
-**Featured Projects**
+### Waya
+Nigerian payments and financial services infrastructure, starting with utilities and bill payments.
 
-**TellySMS — SMS Platform Interface**
+`Fintech` `Payments` `Bill Payments`
 
-A responsive SMS platform frontend with interactive dashboard elements and browser-based data persistence.
+### [Wally](https://github.com/femiroland/wally-prototype)
+A fintech product prototype.
 
-**Live Demo** -   https://tellysms-frontend.vercel.app
+`Fintech` `Product Prototype`
 
-**STASH — Personal Finance Dashboard**
+## 📂 Projects
 
-A minimalist personal finance dashboard featuring interactive interface components and transaction workflows.
+| Project | Description |
+|---|---|
+| [Waya](https://waya-web-one.vercel.app) | Business landing page and web app preview |
+| [Wally](https://github.com/femiroland/wally-prototype) | Fintech product prototype |
+| [Stash](https://stash-v1-sable.vercel.app) | Personal finance dashboard |
 
-**Live Demo** -    https://stash-v1-sable.vercel.app
+## 🔗 Connect with me
 
-*Currently*
-
-* Improving my frontend development skills.
-* Building practical web applications.
-* Exploring API integration and modern frontend workflows.
-* Open to junior frontend opportunities and internships.
-
-**Connect With Me**
-
-* **LinkedIn** - https://www.linkedin.com/in/femiroland/
-* **GitHub** -  https://github.com/femiroland
-* **X** -  https://x.com/thefemiroland
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/femiroland/)
+[![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/thefemiroland)
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:thefemiroland@gmail.com)
