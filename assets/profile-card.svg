@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <rect width="900" height="300" rx="16" fill="#111111"/>
+  <g font-family="monospace" font-size="19">
+    <text x="40" y="55" fill="#ffffff">femiroland@github</text>
+    <path d="M40 75H860" stroke="#444444"/>
+    <g fill="#999999">
+      <text x="40" y="115">Role</text>
+      <text x="40" y="150">Focus</text>
+      <text x="40" y="185">Stack</text>
+      <text x="40" y="220">Building</text>
+      <text x="40" y="255">Location</text>
+    </g>
+    <g fill="#ffffff">
+      <text x="210" y="115">Frontend Developer</text>
+      <text x="210" y="150">Fintech &amp; web products</text>
+      <text x="210" y="185">JavaScript · TypeScript · HTML · CSS</text>
+      <text x="210" y="220">Waya · Wally</text>
+      <text x="210" y="255">Nigeria</text>
+    </g>
+  </g>
+</svg>
