@@ -1,4 +1,4 @@
-![Femi Roland — developer profile](./assets/profile-card.svg)
+![Femi Roland — developer workspace](./profile-workspace.svg)
 
 # Femi Roland
 
